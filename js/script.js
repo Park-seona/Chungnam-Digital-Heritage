@@ -211,6 +211,61 @@ main.addEventListener("wheel", (e) => {
 
 
 // 문화유산 소개 - 카드 슬라이드
+// let introSwiper;
+
+// function initIntroSwiper() {
+//   const swiperEl = document.querySelector(".introSwiper");
+
+//   if (!swiperEl) return;
+
+//   if (window.innerWidth > 1024) {
+//     if (!introSwiper) {
+//       introSwiper = new Swiper(".introSwiper", {
+//         slidesPerView: "auto",
+//         spaceBetween: 46,
+//         loop: true,
+
+//         autoplay: {
+//           delay: 2700,
+//           disableOnInteraction: false,
+//         },
+
+//         pagination: {
+//           el: ".introSwiper > .swiper-pagination",
+//           clickable: true,
+//           renderBullet: function (index, className) {
+//             return `
+//               <span class="${className}">
+//                 <img src="image/page-icon-off.svg" alt="page">
+//               </span>
+//             `;
+//           },
+//         },
+
+//         breakpoints: {
+//           1280: {
+//             spaceBetween: 46,
+//           },
+//           768: {
+//             spaceBetween: 40,
+//           }
+//         },
+//       });
+//     }
+//   } else {
+//     if (introSwiper) {
+//       introSwiper.destroy(true, true);
+//       introSwiper = undefined;
+//     }
+//   }
+// }
+
+// initIntroSwiper();
+
+// window.addEventListener("resize", initIntroSwiper);
+
+
+
 let introSwiper;
 
 function initIntroSwiper() {
@@ -218,11 +273,11 @@ function initIntroSwiper() {
 
   if (!swiperEl) return;
 
-  if (window.innerWidth > 1024) {
+  if (window.innerWidth > 768) {
     if (!introSwiper) {
       introSwiper = new Swiper(".introSwiper", {
         slidesPerView: "auto",
-        spaceBetween: 46,
+        spaceBetween: 40,
         loop: true,
 
         autoplay: {
@@ -236,7 +291,7 @@ function initIntroSwiper() {
           renderBullet: function (index, className) {
             return `
               <span class="${className}">
-                <img src="image/page-icon-off.svg" alt="page">
+                <img src="image/page-icon-off.svg" alt="">
               </span>
             `;
           },
@@ -249,16 +304,13 @@ function initIntroSwiper() {
         },
       });
     }
-  } else {
-    if (introSwiper) {
-      introSwiper.destroy(true, true);
-      introSwiper = undefined;
-    }
+  } else if (introSwiper) {
+    introSwiper.destroy(true, true);
+    introSwiper = undefined;
   }
 }
 
 initIntroSwiper();
-
 window.addEventListener("resize", initIntroSwiper);
 
 
