@@ -1,508 +1,534 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>충남디지털문화유산</title>
-    
-    <link rel="stylesheet" href="css/swiper.css" type="text/css">
 
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/style.css" type="text/css">
-    <link rel="stylesheet" href="css/layout.css" type="text/css">
-    <link rel="stylesheet" href="css/media.css" type="text/css">
-    <link rel="stylesheet" href="css/component.css" type="text/css">
+    <link rel="stylesheet" href="css/swiper.css" type="text/css" />
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" type="text/css" />
+    <link rel="stylesheet" href="css/layout.css" type="text/css" />
+    <link rel="stylesheet" href="css/media.css" type="text/css" />
+    <link rel="stylesheet" href="css/component.css" type="text/css" />
 
     <!-- Swiper css 불러오기 -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
-</head>
-<body>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
     <!-- (전체) 헤더 -->
     <header>
-    <div class="topbar-inner">
-    
-    <!-- LEFT : 로고 -->
-    <a class="topbar-slot topbar-logo" href="https://park-seona.github.io/chungnam-heritage/" aria-label="Home">
-      <!-- 로고는 이미지/SVG로 교체해도 OK -->
-        <img src="image/logo.svg" alt="로고" class="logo-mark">
-    </a>
+      <div class="topbar-inner">
+        <!-- LEFT : 로고 -->
+        <a
+          class="topbar-slot topbar-logo"
+          href="https://park-seona.github.io/chungnam-heritage/"
+          aria-label="Home"
+        >
+          <!-- 로고는 이미지/SVG로 교체해도 OK -->
+          <img src="image/logo.svg" alt="로고" class="logo-mark" />
+        </a>
 
-    <!-- CENTER -->
-    <nav class="pc-nav" aria-label="Primary">
-        <ul class="nav">
-        <li class="nav-item">
-            <a class="nav-link" href="">
-                Heritage Info
-            </a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link" href="">
-                History 
-            </a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link" href="">
-                Map
-            </a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link" href="">
-                Service
-            </a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link" href="">
-                Brand
-            </a>
-        </li>
-        </ul>
-    </nav>
-    
-    <!-- 모바일 : 햄버거 메뉴 아이콘 -->
-    <nav class="mobile">
-        <button class="mobile_menu_toggle">
-            <img src="image/mobile_toggle_btn.svg" alt="mobile toggle button">
-        </button>
-    </nav>
+        <!-- CENTER -->
+        <nav class="pc-nav" aria-label="Primary">
+          <ul class="nav">
+            <li class="nav-item">
+              <a class="nav-link" href=""> Heritage Info </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href=""> History </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href=""> Map </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href=""> Service </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href=""> Brand </a>
+            </li>
+          </ul>
+        </nav>
 
-   </div> <!-- topbar-inner 끝 -->
-
-    
+        <!-- 모바일 : 햄버거 메뉴 아이콘 -->
+        <nav class="mobile">
+          <button class="mobile_menu_toggle">
+            <img src="image/mobile_toggle_btn.svg" alt="mobile toggle button" />
+          </button>
+        </nav>
+      </div>
+      <!-- topbar-inner 끝 -->
     </header>
 
     <!-- 모바일 메뉴 -->
     <aside id="mobile-nav">
-        <header>
-            <button id="close">
-                <img src="image/mobile_menu_close.svg" alt="mobile menu close">
-            </button>
-        </header>
-        <nav>
-            <ul>
-                <li><a href="#">Heritage Info</a></li>
-                <li><a href="#">History</a></li>
-                <li><a href="#">Map</a></li>
-                <li><a href="#">Service</a></li>
-                <li><a href="#">Brand</a></li>
-            </ul>
-        </nav>
+      <header>
+        <button id="close">
+          <img src="image/mobile_menu_close.svg" alt="mobile menu close" />
+        </button>
+      </header>
+      <nav>
+        <ul>
+          <li><a href="#">Heritage Info</a></li>
+          <li><a href="#">History</a></li>
+          <li><a href="#">Map</a></li>
+          <li><a href="#">Service</a></li>
+          <li><a href="#">Brand</a></li>
+        </ul>
+      </nav>
     </aside>
     <!-- 모바일 블러창 -->
     <div class="menu-overlay"></div>
 
-
     <!-- 메인 배너 -->
     <main>
-        <section class="main-banner">
-            <figure>
-                <img class="pc-main" src="image/main-bg.jpg" alt="main img">
-                <img class="mobile-main" src="image/main-bg-mobile.png" alt="main img">
-                <img class="big-mobile-main" src="image/main-bg-big-mobile.png" alt="main img">
-            </figure>
+      <section class="main-banner">
+        <figure>
+          <img class="pc-main" src="image/main-bg.jpg" alt="main img" />
+          <img
+            class="mobile-main"
+            src="image/main-bg-mobile.png"
+            alt="main img"
+          />
+          <img
+            class="big-mobile-main"
+            src="image/main-bg-big-mobile.png"
+            alt="main img"
+          />
+        </figure>
 
-            <div class="main-txt">
-                <p class="main-txt-sub">과거와 현재의 숨결을 담은</p> 
-                <h1 class="main-txt-title">충남디지털문화유산</h1> 
-            </div>
+        <div class="main-txt">
+          <p class="main-txt-sub">과거와 현재의 숨결을 담은</p>
+          <h1 class="main-txt-title">충남디지털문화유산</h1>
+        </div>
 
-            <div class="search-wrap">
-                <input
-                    type="text"
-                    placeholder="문화유산 이름을 검색해보세요">
-                <button>
-                    <img src="image/main-search-icon.svg" alt="search icon">
-                </button>
-            </div>
-        </section>
+        <div class="search-wrap">
+          <input type="text" placeholder="문화유산 이름을 검색해보세요" />
+          <button>
+            <img src="image/main-search-icon.svg" alt="search icon" />
+          </button>
+        </div>
+      </section>
 
-        <section class="heritage-intro">
-            
-            
-                <div class="section-header">
-                    <span class="section-sub">주요 문화유산</span>
-                    <h2 class="section-title">문화유산 소개</h2>
+      <section class="heritage-intro">
+        <div class="section-header">
+          <span class="section-sub">주요 문화유산</span>
+          <h2 class="section-title">문화유산 소개</h2>
+        </div>
+
+        <div class="swiper introSwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="card-box">
+                <img src="image/intro-img-01.jpg" alt="공산성" />
+
+                <div class="card-text">
+                  <div class="card-text-top">
+                    <h2>공산성</h2>
+                    <span>충청남도 공주시 삼천리</span>
+                  </div>
+
+                  <p>
+                    금강변 야산의 계곡을 둘러싼 산성으로, 원래는 흙으로 쌓은
+                    토성이었으나 조선시대에 석성으로 고쳤다. 쌓은 연대는
+                    정확하지 않으며, 백제 때에는 웅진성으로, 고려시대에는
+                    공주산성·공산성으로, 조선 인조 이후에는 쌍수산성으로 불렀다.
+                  </p>
                 </div>
-    
-                <div class="swiper introSwiper">
-                <div class="swiper-wrapper">
-                    <div class="swiper-slide">
-                        <div class="card-box">
-                            <img src="image/intro-img-01.jpg" alt="공산성">
-    
-                            <div class="card-text">
-                                <div class="card-text-top">
-                                    <h2>공산성</h2>
-                                    <span>충청남도 공주시 삼천리</span>
-                                </div>
-    
-                                <p>
-                                    금강변 야산의 계곡을 둘러싼 산성으로, 
-                                    원래는 흙으로 쌓은 토성이었으나 조선시대에 석성으로 고쳤다. 쌓은 연대는 정확하지 않으며, 
-                                    백제 때에는 웅진성으로, 고려시대에는 공주산성·공산성으로, 조선 인조 이후에는 쌍수산성으로 불렀다.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div class="card-box">
-                            <img src="image/intro-img-02.jpg" alt="문헌서원">
-    
-                            <div class="card-text">
-                                <div class="card-text-top">
-                                    <h2>문헌서원</h2>
-                                    <span>충청남도 서천군 기산면</span>
-                                </div>
-    
-                                <p>
-                                    이곡과 이색의 학문과 덕행을 기리기 위해 세워진 서원으로, 
-                                    소실과 이전을 거쳐 현재의 모습으로 복원되었고 이색은 많은
-                                    제자를 배출해 조선 성리학 발전에 기여한 대표 학자로 평가된다.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div class="card-box">
-                            <img src="image/intro-img-03.jpg" alt="성주사지">
-    
-                            <div class="card-text">
-                                <div class="card-text-top">
-                                    <h2>성주사지</h2>
-                                    <span>충청남도 보령시 성주면</span>
-                                </div>
-    
-                                <p>
-                                    성주사지 금당터 뒤에 있는 3기 석탑 중 가운데 탑으로,
-                                    2단 기단 위 3층 탑신 구조와 문짝·자물쇠 조각이 특징인
-                                    통일신라 후기 작품으로 화려한 모습이 돋보이나 일부 파손이 심한 문화유산이다.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div class="card-box">
-                            <img src="image/intro-img-01.jpg" alt="공산성">
-    
-                            <div class="card-text">
-                                <div class="card-text-top">
-                                    <h2>공산성</h2>
-                                    <span>충청남도 공주시 삼천리</span>
-                                </div>
-    
-                                <p>
-                                    금강변 야산의 계곡을 둘러싼 산성으로, 
-                                    원래는 흙으로 쌓은 토성이었으나 조선시대에 석성으로 고쳤다. 쌓은 연대는 정확하지 않으며, 
-                                    백제 때에는 웅진성으로, 고려시대에는 공주산성·공산성으로, 조선 인조 이후에는 쌍수산성으로 불렀다.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div class="card-box">
-                            <img src="image/intro-img-02.jpg" alt="문헌서원">
-    
-                            <div class="card-text">
-                                <div class="card-text-top">
-                                    <h2>문헌서원</h2>
-                                    <span>충청남도 서천군 기산면</span>
-                                </div>
-    
-                                <p>
-                                    이곡과 이색의 학문과 덕행을 기리기 위해 세워진 서원으로, 
-                                    소실과 이전을 거쳐 현재의 모습으로 복원되었고 이색은 많은
-                                    제자를 배출해 조선 성리학 발전에 기여한 대표 학자로 평가된다.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- <div class="swiper-slide">Slide 6</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card-box">
+                <img src="image/intro-img-02.jpg" alt="문헌서원" />
+
+                <div class="card-text">
+                  <div class="card-text-top">
+                    <h2>문헌서원</h2>
+                    <span>충청남도 서천군 기산면</span>
+                  </div>
+
+                  <p>
+                    이곡과 이색의 학문과 덕행을 기리기 위해 세워진 서원으로,
+                    소실과 이전을 거쳐 현재의 모습으로 복원되었고 이색은 많은
+                    제자를 배출해 조선 성리학 발전에 기여한 대표 학자로
+                    평가된다.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card-box">
+                <img src="image/intro-img-03.jpg" alt="성주사지" />
+
+                <div class="card-text">
+                  <div class="card-text-top">
+                    <h2>성주사지</h2>
+                    <span>충청남도 보령시 성주면</span>
+                  </div>
+
+                  <p>
+                    성주사지 금당터 뒤에 있는 3기 석탑 중 가운데 탑으로, 2단
+                    기단 위 3층 탑신 구조와 문짝·자물쇠 조각이 특징인 통일신라
+                    후기 작품으로 화려한 모습이 돋보이나 일부 파손이 심한
+                    문화유산이다.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card-box">
+                <img src="image/intro-img-01.jpg" alt="공산성" />
+
+                <div class="card-text">
+                  <div class="card-text-top">
+                    <h2>공산성</h2>
+                    <span>충청남도 공주시 삼천리</span>
+                  </div>
+
+                  <p>
+                    금강변 야산의 계곡을 둘러싼 산성으로, 원래는 흙으로 쌓은
+                    토성이었으나 조선시대에 석성으로 고쳤다. 쌓은 연대는
+                    정확하지 않으며, 백제 때에는 웅진성으로, 고려시대에는
+                    공주산성·공산성으로, 조선 인조 이후에는 쌍수산성으로 불렀다.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card-box">
+                <img src="image/intro-img-02.jpg" alt="문헌서원" />
+
+                <div class="card-text">
+                  <div class="card-text-top">
+                    <h2>문헌서원</h2>
+                    <span>충청남도 서천군 기산면</span>
+                  </div>
+
+                  <p>
+                    이곡과 이색의 학문과 덕행을 기리기 위해 세워진 서원으로,
+                    소실과 이전을 거쳐 현재의 모습으로 복원되었고 이색은 많은
+                    제자를 배출해 조선 성리학 발전에 기여한 대표 학자로
+                    평가된다.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- <div class="swiper-slide">Slide 6</div>
                     <div class="swiper-slide">Slide 7</div>
                     <div class="swiper-slide">Slide 8</div>
                     <div class="swiper-slide">Slide 9</div> -->
-                </div>
-                <div class="swiper-pagination"></div>
-                </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </section>
 
+      <section class="history">
+        <div class="container">
+          <div class="section-header">
+            <span class="fc-9b2">역사 속 문화유산</span>
+            <h2 class="fc-333">문화유산의 기록들</h2>
+          </div>
 
-        </section>
+          <!-- 마우스 커서 -->
+          <div class="custom-cursor">
+            <span>ARCHIVE<br />VIEW</span>
+          </div>
 
-        <section class="history">
-            <div class="container">
-            <div class="section-header">
-                <span class="fc-9b2">역사 속 문화유산</span>
-                <h2 class="fc-333">문화유산의 기록들</h2>
+          <div class="history-img-wrap">
+            <div class="img-box-01 hover-image">
+              <img
+                src="image/history-img-prev-01.png"
+                data-hover="image/history-img-01.png"
+                data-origin="image/history-img-prev-01.png"
+                alt="history img"
+              />
+
+              <div class="history-info">
+                <h3>유관순 열사 유적</h3>
+                <p>
+                  금강변 야산의 계곡을 둘러싼 산성으로, 원래는 흙으로 쌓은
+                  토성이었으나 조선시대에 석성으로 고쳤다. 쌓은 연대는 정확하지
+                  않으며, 백제 때에는 웅진성으로, 고려시대에는
+                  공주산성·공산성으로, 조선 인조 이후에는 쌍수산성으로 불렀다.
+                </p>
+              </div>
             </div>
+            <div class="img-box-02 hover-image">
+              <img
+                src="image/history-img-prev-02.png"
+                data-hover="image/history-img-02.png"
+                data-origin="image/history-img-prev-02.png"
+                alt="history img"
+              />
 
-            <!-- 마우스 커서 -->
-            <div class="custom-cursor">  
-                <span>ARCHIVE<br>VIEW</span>
+              <div class="history-info">
+                <h3>윤봉길 의사 유적</h3>
+                <p>
+                  광현당과 저한당에서 성장하며 농촌 계몽운동과 문맹퇴치에 힘썼고
+                  1932년 상하이 홍구공원에서 ‘4·29 의거’를 일으켜 항일
+                  독립운동에 큰 영향을 미쳤으며 이후 체포되어 25세에 순국하였다.
+                </p>
+              </div>
             </div>
+            <div class="img-box-03 hover-image">
+              <img
+                src="image/history-img-prev-03.png"
+                data-hover="image/history-img-03.png"
+                data-origin="image/history-img-prev-03.png"
+                alt="history img"
+              />
 
-                
-                    <div class="img-box-01 hover-image">
-                        <img src="image/history-img-prev-01.png"
-                            data-hover="image/history-img-01.png"
-                            data-origin="image/history-img-prev-01.png"
-                            alt="history img">
-        
-                        <div class="history-info">
-                            <h3>유관순 열사 유적</h3>
-                            <p>
-                                금강변 야산의 계곡을 둘러싼 산성으로, 원래는 흙으로 쌓은 토성이었으나 조선시대에 석성으로 고쳤다.
-                                쌓은 연대는 정확하지 않으며, 백제 때에는 웅진성으로, 고려시대에는 공주산성·공산성으로, 
-                                조선 인조 이후에는 쌍수산성으로 불렀다.
-                            </p>
-                        </div>
-                    </div> 
-                    <div class="img-box-02 hover-image">
-                        <img src="image/history-img-prev-02.png" 
-                            data-hover="image/history-img-02.png"
-                            data-origin="image/history-img-prev-02.png"
-                            alt="history img">
-        
-                        <div class="history-info">
-                            <h3>윤봉길 의사 유적</h3>
-                            <p>
-                                광현당과 저한당에서 성장하며 농촌 계몽운동과 문맹퇴치에 힘썼고
-                                1932년 상하이 홍구공원에서 ‘4·29 의거’를 일으켜 항일 독립운동에
-                                큰 영향을 미쳤으며 이후 체포되어 25세에 순국하였다.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="img-box-03 hover-image">
-                        <img src="image/history-img-prev-03.png"
-                            data-hover="image/history-img-03.png"
-                            data-origin="image/history-img-prev-03.png"
-                            alt="history img">
-        
-                        <div class="history-info">
-                            <h3>아산 이충무공묘</h3>
-                            <p>
-                                현재 아산에 위치한 충무공 이순신의 장군의 무덤이며 
-                                임진왜란 때 거북선을 활용해 한산도 · 노량 등 해전에서 
-                                승리를 이끌었으나 노량해전에서 전사하였다.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="img-box-04 hover-image">
-                        <img src="image/history-img-prev-04.png"
-                            data-hover="image/history-img-04.png"
-                            data-origin="image/history-img-prev-04.png"
-                            alt="history img">
-        
-                        <div class="history-info">
-                            <h3>김좌진 장군 생가지</h3>
-                            <p>
-                                충청남도 홍성 출신으로 대한제국 후기의 독립운동가이며 
-                                청산리전투를 승리로 이끈 독립군 지휘관으로 만주에서 
-                                항일투쟁에 헌신하다 1930년에 순국하였다.
-                            </p>
-                        </div>
-                    </div>
-
+              <div class="history-info">
+                <h3>아산 이충무공묘</h3>
+                <p>
+                  현재 아산에 위치한 충무공 이순신의 장군의 무덤이며 임진왜란 때
+                  거북선을 활용해 한산도 · 노량 등 해전에서 승리를 이끌었으나
+                  노량해전에서 전사하였다.
+                </p>
+              </div>
             </div>
-        </section>
+            <div class="img-box-04 hover-image">
+              <img
+                src="image/history-img-prev-04.png"
+                data-hover="image/history-img-04.png"
+                data-origin="image/history-img-prev-04.png"
+                alt="history img"
+              />
 
-        <section class="since-year">
-            <div class="container">
-                <div class="since-text">
-                    <span>The Beginning of Digital Heritage</span>
-                    <h2>SINCE 2003</h2>
-                </div>
+              <div class="history-info">
+                <h3>김좌진 장군 생가지</h3>
+                <p>
+                  충청남도 홍성 출신으로 대한제국 후기의 독립운동가이며
+                  청산리전투를 승리로 이끈 독립군 지휘관으로 만주에서 항일투쟁에
+                  헌신하다 1930년에 순국하였다.
+                </p>
+              </div>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
-        
+      <section class="since-year">
+        <div class="container">
+          <div class="since-text">
+            <span>The Beginning of Digital Heritage</span>
+            <h2>SINCE 2003</h2>
+          </div>
+        </div>
+      </section>
 
-            
-        
-
-            <section id="sec1" class="active">
-                    <div class="year-header">
-                        <span>2003</span>
-                        <h2>
-                            유네스코는 ‘디지털 유산의 보존에 대한 헌장’을 제정하며<br>
-                            ‘디지털 헤리티지’라는 개념 정립
-                        </h2>
-                    </div>
-    
-                    <div class="img-wrap">
-                        <img class="img-01" src="image/2003-img.png" alt="history img">
-                    </div>
-    
-                    <div class="circle-wrap">
-                            <div class="circle"></div>
-                            <span>디지털 문화유산의 시작</span>
-                    </div>
-    
-                    <div class="line"></div>
-        
-                    <!-- 인디케이터 생성 -->
-                    <div class="indicator">
-                        <span id="current"><strong>1</strong>/3</span>
-                        <span class="year-txt">Our history</span>
-                    </div>
-
-                    <!-- 모바일용 세로선 -->
-                    <div class="mb-line"></div>
-        
-            </section>
-        
-            <section id="sec2">
-                        <div class="year-header">
-                            <span>2019</span>
-                            <h2>
-                                사라진 문화유산을 가상현실(VR),<br>
-                                증강현실(AR) 기술을 통해 복원 성공
-                            </h2>
-                        </div>
-    
-                        <div class="img-wrap">
-                            <img class="img-01" src="image/2019-img.png" alt="history img">
-                        </div>     
-        
-                        <div class="circle-wrap">
-                            <div class="circle"></div>
-                            <span>디지털 기술의 확장</span>
-                        </div>
-    
-                        <div class="line"></div>
-    
-                        <!-- 인디케이터 생성 -->
-                        <div class="indicator">
-                            <span id="current"><strong>2</strong>/3</span>
-                            <span class="year-txt">Our history</span>
-                        </div>
-            </section>
-        
-        
-            <section id="sec3">
-                        <div class="year-header">
-                            <span>2021</span>
-                            <h2>
-                                공주시, 국내 첫 디지털 문화유산 전시회 개최
-                            </h2>
-                        </div>
-    
-                        <div class="img-wrap">
-                            <img class="img-02" src="image/2021-img.png" alt="history img">
-                        </div>
-        
-    
-                        <div class="circle-wrap">
-                            <div class="circle"></div>
-                            <span>디지털 문화유산의 확산</span>
-                        </div>
-    
-                        <div class="line"></div>
-    
-                        <!-- 인디케이터 생성 -->
-                        <div class="indicator">
-                            <span id="current"><strong>3</strong>/3</span>
-                            <span class="year-txt">Our history</span>
-                        </div>
-            </section>
-           
-
-        
-
-        <section class="partners">
-            
-            <div class="logo-slider">
-            <div class="logo-track">
-
-                <!-- set 01 -->
-                <img src="image/partner-01.svg" alt="partner logo">
-                <img src="image/partner-02.svg" alt="partner logo">
-                <img src="image/partner-03.svg" alt="partner logo">
-                <img src="image/partner-04.svg" alt="partner logo">
-                <img src="image/partner-05.svg" alt="partner logo">
-                <img src="image/partner-06.svg" alt="partner logo">
-                <img src="image/partner-07.svg" alt="partner logo">
-
-                <!-- set 02-->
-                <img src="image/partner-01.svg" alt="partner logo">
-                <img src="image/partner-02.svg" alt="partner logo">
-                <img src="image/partner-03.svg" alt="partner logo">
-                <img src="image/partner-04.svg" alt="partner logo">
-                <img src="image/partner-05.svg" alt="partner logo">
-                <img src="image/partner-06.svg" alt="partner logo">
-                <img src="image/partner-07.svg" alt="partner logo">
-
-                <!-- set 03-->
-                <img src="image/partner-01.svg" alt="partner logo">
-                <img src="image/partner-02.svg" alt="partner logo">
-                <img src="image/partner-03.svg" alt="partner logo">
-                <img src="image/partner-04.svg" alt="partner logo">
-                <img src="image/partner-05.svg" alt="partner logo">
-                <img src="image/partner-06.svg" alt="partner logo">
-                <img src="image/partner-07.svg" alt="partner logo">
-
-            </div>
-            </div>
-            
-        </section>
-
-    <footer class="footer">
-        
-        <div class="footer-inner">
-
-        <!-- 좌측 -->
-        <div class="footer-left">
-          <h3 class="footer-title">충남 디지털 문화유산</h3>
-          <img src="image/footer-logo.svg" alt="logo" class="footer-logo">
+      <section id="sec1" class="active">
+        <div class="year-header">
+          <span>2003</span>
+          <h2>
+            유네스코는 ‘디지털 유산의 보존에 대한 헌장’을 제정하며<br />
+            ‘디지털 헤리티지’라는 개념 정립
+          </h2>
         </div>
 
-        <!-- 우측 -->
-        <div class="footer-right">
-          <div class="info-row-wrap">
+        <div class="img-wrap">
+          <img class="img-01" src="image/2003-img.png" alt="history img" />
+        </div>
+
+        <div class="circle-wrap">
+          <div class="circle"></div>
+          <span>디지털 문화유산의 시작</span>
+        </div>
+
+        <div class="line"></div>
+
+        <!-- 인디케이터 생성 -->
+        <div class="indicator">
+          <span id="current"><strong>1</strong>/3</span>
+          <span class="year-txt">Our history</span>
+        </div>
+
+        <!-- 모바일용 세로선 -->
+        <div class="mb-line"></div>
+      </section>
+
+      <section id="sec2">
+        <div class="year-header">
+          <span>2019</span>
+          <h2>
+            사라진 문화유산을 가상현실(VR),<br />
+            증강현실(AR) 기술을 통해 복원 성공
+          </h2>
+        </div>
+
+        <div class="img-wrap">
+          <img class="img-01" src="image/2019-img.png" alt="history img" />
+        </div>
+
+        <div class="circle-wrap">
+          <div class="circle"></div>
+          <span>디지털 기술의 확장</span>
+        </div>
+
+        <div class="line"></div>
+
+        <!-- 인디케이터 생성 -->
+        <div class="indicator">
+          <span id="current"><strong>2</strong>/3</span>
+          <span class="year-txt">Our history</span>
+        </div>
+      </section>
+
+      <section id="sec3">
+        <div class="year-header">
+          <span>2021</span>
+          <h2>공주시, 국내 첫 디지털 문화유산 전시회 개최</h2>
+        </div>
+
+        <div class="img-wrap">
+          <img class="img-02" src="image/2021-img.png" alt="history img" />
+        </div>
+
+        <div class="circle-wrap">
+          <div class="circle"></div>
+          <span>디지털 문화유산의 확산</span>
+        </div>
+
+        <div class="line"></div>
+
+        <!-- 인디케이터 생성 -->
+        <div class="indicator">
+          <span id="current"><strong>3</strong>/3</span>
+          <span class="year-txt">Our history</span>
+        </div>
+      </section>
+
+      <section class="partners">
+        <div class="logo-slider">
+          <div class="logo-track">
+            <!-- set 01 -->
+            <img src="image/partner-01.svg" alt="partner logo" />
+            <img src="image/partner-02.svg" alt="partner logo" />
+            <img src="image/partner-03.svg" alt="partner logo" />
+            <img src="image/partner-04.svg" alt="partner logo" />
+            <img src="image/partner-05.svg" alt="partner logo" />
+            <img src="image/partner-06.svg" alt="partner logo" />
+            <img src="image/partner-07.svg" alt="partner logo" />
+
+            <!-- set 02-->
+            <img src="image/partner-01.svg" alt="partner logo" />
+            <img src="image/partner-02.svg" alt="partner logo" />
+            <img src="image/partner-03.svg" alt="partner logo" />
+            <img src="image/partner-04.svg" alt="partner logo" />
+            <img src="image/partner-05.svg" alt="partner logo" />
+            <img src="image/partner-06.svg" alt="partner logo" />
+            <img src="image/partner-07.svg" alt="partner logo" />
+
+            <!-- set 03-->
+            <img src="image/partner-01.svg" alt="partner logo" />
+            <img src="image/partner-02.svg" alt="partner logo" />
+            <img src="image/partner-03.svg" alt="partner logo" />
+            <img src="image/partner-04.svg" alt="partner logo" />
+            <img src="image/partner-05.svg" alt="partner logo" />
+            <img src="image/partner-06.svg" alt="partner logo" />
+            <img src="image/partner-07.svg" alt="partner logo" />
+          </div>
+        </div>
+      </section>
+
+      <!-- <footer class="footer">
+        <div class="footer-inner">
+          <div class="footer-left">
+            <h3 class="footer-title">충남 디지털 문화유산</h3>
+            <img src="image/footer-logo.svg" alt="logo" class="footer-logo" />
+          </div>
+
+          <div class="footer-right">
+            <div class="info-row-wrap">
               <div class="info-row">
                 <span class="label">ADDRESS</span>
-                <span class="value">(32555) 충청남도 홍성군 홍북읍 충남대로 21 충남도청</span>
+                <span class="value"
+                  >(32555) 충청남도 홍성군 홍북읍 충남대로 21 충남도청</span
+                >
               </div>
-    
+
               <div class="info-row">
                 <span class="label">TEL</span>
                 <span class="value">041-635-3000</span>
               </div>
-    
+
               <div class="info-row">
                 <span class="label">E-MAIL</span>
                 <span class="value">ABC@gmail.com</span>
               </div>
-          </div>
+            </div>
 
-          <div class="sns">
-            <a href="#"><img src="image/icon-instagram.svg" alt=""></a>
-            <a href="#"><img src="image/icon-twitter.svg" alt=""></a>
-            <a href="#"><img src="image/icon-youtube.svg" alt=""></a>
+            <div class="sns">
+              <a href="#"><img src="image/icon-instagram.svg" alt="" /></a>
+              <a href="#"><img src="image/icon-twitter.svg" alt="" /></a>
+              <a href="#"><img src="image/icon-youtube.svg" alt="" /></a>
+            </div>
           </div>
         </div>
+      </footer> -->
 
-      </div>
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <!-- 사이트 타이틀 -->
+          <h2 class="footer-title">충남 디지털 문화유산</h2>
 
-      <!-- 하단 아이콘 -->
-      <!-- <div class="footer-bottom">
-        <div class="sns">
-          <a href="#"><img src="image/icon-instagram.svg" alt=""></a>
-          <a href="#"><img src="image/icon-twitter.svg" alt=""></a>
-          <a href="#"><img src="image/icon-youtube.svg" alt=""></a>
+          <!-- 주소 및 연락처 -->
+          <div class="footer-info">
+            <dl>
+              <div>
+                <dt>ADDRESS</dt>
+                <dd>(32255) 충청남도 홍성군 홍북읍 충남대로 21 충청남도청</dd>
+              </div>
+
+              <div>
+                <dt>TEL</dt>
+                <dd>
+                  <a href="tel:0416353000">041-635-3000</a>
+                </dd>
+              </div>
+
+              <div>
+                <dt>E-MAIL</dt>
+                <dd>
+                  <a href="mailto:ABC@gmail.com">ABC@gmail.com</a>
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- 하단 로고 -->
+          <div class="footer-logo">
+            <a href="index.html">
+              <img src="image/footer-logo.svg" alt="충남 디지털 문화유산" />
+            </a>
+          </div>
+
+          <!-- SNS -->
+          <div class="footer-sns">
+            <a href="#" aria-label="인스타그램">
+              <img src="image/icon-instagram.svg" alt="" />
+            </a>
+
+            <a href="#" aria-label="트위터">
+              <img src="image/icon-twitter.svg" alt="" />
+            </a>
+
+            <a href="#" aria-label="유튜브">
+              <img src="image/icon-youtube.svg" alt="" />
+            </a>
+          </div>
         </div>
-      </div> -->
-    </footer>
-        
-
+      </footer>
     </main>
-
-    
-    
 
     <!-- Swiper JS -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 
     <!-- script.js 불러오기 -->
     <script src="js/script.js" defer></script>
-
-    
-</body>
+  </body>
 </html>
